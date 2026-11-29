@@ -16,6 +16,24 @@ export type EmberEdition = {
 
 export const EMBER_EDITIONS: EmberEdition[] = [
   {
+    slug: "watch-the-gate",
+    issue: 8,
+    title: "Watch the gate",
+    lede: "Advent begins this Sunday. This week the household keeps the ordinary Friday, sets a plain table for the waiting, and stays on the watch so the master does not find the house sleeping.",
+    dateLabel: "November 29, 2026",
+    sundayLabel: "First Sunday of Advent",
+    lanes: [
+      { lane: "fast", title: "Friday, December 4: ordinary abstinence from meat. Advent asks no extra fast; the Friday still counts." },
+      { lane: "food", title: "Keep the table ordinary. The waiting does not need a new menu." },
+      { lane: "prayer", title: "Watch, therefore; you do not know when the lord of the house is coming. May he not come suddenly and find you sleeping." },
+    ],
+    body: [
+      "Jesus tells the servants the master is away. The gatekeeper is ordered to stay on the watch. You do not know the hour—evening, midnight, cockcrow, or morning. A tired parent knows that late quiet. The children are down, the house is still, and sleep is what the body asks first. That is the hour the watch is real.",
+      "Isaiah says the Lord is our father, we are the clay, and he is the potter. The household does not reshape itself for Advent. It remains the same body that carried the weeks before. Friday abstinence is the small turning the clay can make: Latin-rite Catholics fourteen and older leave the meat. Illness, pregnancy, and nursing already shape the week; the Church does not ask a harder form of the same obedience. Sleep is part of the watch. Protect the hour so the gate is not left empty.",
+      "Paul writes that God is faithful and will keep the house firm to the end as it waits for the revelation of our Lord Jesus Christ. The December Ember days fall later—Wednesday the 16th, Friday the 18th, Saturday the 19th—traditional, not required. For now the floor is enough: Friday meatless, the table set with what the pantry holds, the prayer said before the lights go out. Watch.",
+    ],
+  },
+  {
     slug: "oil-already-in-hand",
     issue: 7,
     title: "Oil already in hand",
