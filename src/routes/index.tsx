@@ -74,7 +74,7 @@ function Home() {
       <div className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 sm:py-12">
         <div className="rounded-2xl border border-accent-soft bg-accent-soft/40 p-5 sm:p-6">
           <p className="text-[10px] font-semibold uppercase tracking-[1.5px] text-accent">The season</p>
-          <h2 className="mt-1 text-lg font-semibold text-fg">Advent begins Sunday, November 29</h2>
+          <h2 className="mt-1 text-lg font-semibold text-fg">Advent began Sunday, November 29</h2>
           <p className="mt-2 text-sm leading-relaxed text-muted">
             No fast is required, but Fridays still count and the December Ember days fall on the 16th, 18th, and
             19th.
