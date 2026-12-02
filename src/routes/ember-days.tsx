@@ -190,6 +190,11 @@ function EmberDaysPage() {
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
           <li>
+            <Link to="/lent" className={linkClass}>
+              Lent 2027: Catholic fasting rules and dates
+            </Link>
+          </li>
+          <li>
             <Link to="/advent" className={linkClass}>
               How to fast in Advent: a Catholic guide (2026)
             </Link>

@@ -147,7 +147,7 @@ export function emberHead(edition: EmberEdition = latestEdition(), path?: string
 }
 
 /** Static, indexable routes. Keep in sync with src/routes when adding pages. */
-export const STATIC_PATHS = ["/", "/fasting", "/advent", "/ember-days", "/essays", "/ember", "/shop", "/faq", "/about", "/contact"] as const;
+export const STATIC_PATHS = ["/", "/fasting", "/advent", "/lent", "/ember-days", "/essays", "/ember", "/shop", "/faq", "/about", "/contact"] as const;
 
 /** Last substantive edit to the seasonal guides. */
 export const GUIDE_UPDATED = "2026-11-18";
@@ -165,6 +165,7 @@ export function sitemapEntries(): SitemapEntry[] {
     "/ember": latestEmber,
     "/essays": latestEssay,
     "/advent": GUIDE_UPDATED,
+    "/lent": "2026-12-02",
     "/ember-days": GUIDE_UPDATED,
   };
 

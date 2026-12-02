@@ -1,0 +1,181 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { GuideFaqList, GuideSection, linkClass } from "@/components/guide";
+import { SubscribeForm } from "@/components/subscribe-form";
+import { guideHead, type GuideFaq } from "@/lib/seo";
+import { SISTER } from "@/lib/site";
+import { withUtm } from "@/lib/utm";
+
+const FAQS: GuideFaq[] = [
+  {
+    q: "When is Lent in 2027?",
+    a: "Lent 2027 begins on Ash Wednesday, February 10, and ends on the evening of Holy Thursday, March 25, with the Mass of the Lord’s Supper. Easter Sunday is March 28.",
+  },
+  {
+    q: "What fasting is required in Lent?",
+    a: "In the Latin Church in the United States, Catholics ages 18 to 59 fast on Ash Wednesday (February 10) and Good Friday (March 26): one full meal and two smaller meals that together do not equal it. Those 14 and older abstain from meat on those days and on every Friday of Lent.",
+  },
+  {
+    q: "Is there abstinence on the Friday of St. Joseph in 2027?",
+    a: "No. March 19 is the Solemnity of St. Joseph, and solemnities lift the Friday abstinence (canon 1251).",
+  },
+  {
+    q: "Do children have to fast in Lent?",
+    a: "No. Children under 14 are not bound to abstinence, and no one under 18 is bound to fast. Parents are still asked to form them in the sense of penance.",
+  },
+];
+
+export const Route = createFileRoute("/lent")({
+  head: () =>
+    guideHead({
+      title: "Lent 2027: Catholic fasting rules and dates",
+      description:
+        "Ash Wednesday February 10, Good Friday March 26, Easter March 28. What the Church requires for fasting and abstinence in Lent 2027, what is optional, and a plain household plan.",
+      path: "/lent",
+      date: "2026-12-02",
+      faqs: FAQS,
+    }),
+  component: LentPage,
+});
+
+function LentPage() {
+  const sisterHref = withUtm(SISTER.href, {
+    source: "viasalutis",
+    medium: "referral",
+    campaign: "lent",
+  });
+
+  return (
+    <main className="mx-auto max-w-2xl px-4 py-10 sm:px-6 sm:py-12">
+      <p className="text-sm font-medium text-accent">A Catholic guide · Lent 2027</p>
+      <h1 className="mt-2 font-display text-3xl font-semibold leading-tight text-fg sm:text-4xl">
+        Lent 2027: Catholic fasting rules and dates
+      </h1>
+      <p className="mt-4 border-l-2 border-gold pl-4 text-sm leading-relaxed text-muted italic">
+        Return to me with your whole heart. — Joel 2:12
+      </p>
+      <p className="mt-6 text-base leading-relaxed text-fg/90">
+        Lent 2027 begins on <strong>Ash Wednesday, February 10</strong>, and ends on the evening of{" "}
+        <strong>Holy Thursday, March 25</strong>, with the Mass of the Lord’s Supper. Easter Sunday is{" "}
+        <strong>March 28</strong>. Below is what the Church in the United States asks, what is traditional and optional, and a simple way a household can keep the season.
+      </p>
+
+      <GuideSection title="Key dates for Lent 2027">
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Ash Wednesday:</strong> February 10. Fast and abstinence for those bound.
+          </li>
+          <li>
+            <strong>Fridays of Lent:</strong> February 12, 19, 26; March 5, 12, and 26 (Good Friday). Abstinence from meat. March 19 is the Solemnity of St. Joseph, so abstinence is lifted.
+          </li>
+          <li>
+            <strong>Palm Sunday:</strong> March 21.
+          </li>
+          <li>
+            <strong>Holy Thursday:</strong> March 25. Lent ends with the evening Mass of the Lord’s Supper.
+          </li>
+          <li>
+            <strong>Good Friday:</strong> March 26. Fast and abstinence.
+          </li>
+          <li>
+            <strong>Holy Saturday:</strong> March 27. The Easter Vigil is celebrated after nightfall.
+          </li>
+          <li>
+            <strong>Easter Sunday:</strong> March 28.
+          </li>
+        </ul>
+        <p>
+          The traditional Ember days of Lent fall on Wednesday, February 17; Friday, February 19; and Saturday, February 20. They are voluntary in the United States.
+        </p>
+      </GuideSection>
+
+      <GuideSection title="What the Church requires">
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Fast days:</strong> Ash Wednesday and Good Friday only. Catholics ages 18 to 59 in ordinary health take one full meal and two smaller meals that together do not equal the full meal. Solid food is not taken between meals; liquids are allowed.
+          </li>
+          <li>
+            <strong>Abstinence:</strong> From meat on Ash Wednesday, Good Friday, and every Friday of Lent for those 14 and older. In Lent there is no substitute penance for Friday abstinence.
+          </li>
+          <li>
+            <strong>Outside Lent</strong>, the U.S. bishops permit another act of penance in place of Friday abstinence. That permission does not apply during Lent.
+          </li>
+          <li>
+            <strong>The Eucharistic fast</strong> remains one hour before Holy Communion.
+          </li>
+          <li>
+            Those 60 and older are not bound to fast. The sick, those who are pregnant or nursing, and anyone for whom food is already a difficulty are excused, and a pastor can dispense for a just reason.
+          </li>
+        </ul>
+      </GuideSection>
+
+      <GuideSection title="What is traditional and optional">
+        <p>
+          Many households keep more than the minimum: a meatless meal on other days, a fast on one weekday, the Ember days, the Stations of the Cross, or a simple alms. None of these is required. A small penance kept to Easter is worth more than a large one abandoned in the second week.
+        </p>
+        <p>
+          Sundays are never fast days. The season is penitential, but it is also ordered to the joy of Easter.
+        </p>
+      </GuideSection>
+
+      <GuideSection title="A plain household plan">
+        <p>
+          Children do not fast and are not bound to abstinence until 14. Give them small, concrete sacrifices they can keep and end gladly at Easter. Never take a meal from a child.
+        </p>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>Keep the required days without exception for those bound.</li>
+          <li>Choose one additional weekday for a voluntary fast, if health allows.</li>
+          <li>Put the money saved from meat or treats into an alms jar for the poor or the parish.</li>
+          <li>Pray the Stations once a week, or simply say a short prayer for the dead each evening.</li>
+          <li>Make a good confession before Easter.</li>
+        </ul>
+        <p className="text-sm text-muted">
+          If fasting has become a way to punish the body, or food is already a struggle, leave the fast aside and talk to a priest and a doctor. This is a rule of prayer, not medical advice.
+        </p>
+      </GuideSection>
+
+      <GuideSection title="Common questions">
+        <GuideFaqList faqs={FAQS} />
+      </GuideSection>
+
+      <div className="mt-10">
+        <p className="text-base leading-relaxed text-fg/90">
+          Ember is a short Sunday letter: one fast, one food, and one prayer for the week ahead. It keeps the season with you.
+        </p>
+        <SubscribeForm />
+      </div>
+
+      <div className="mt-10 border-t border-border pt-8 text-sm leading-relaxed text-muted">
+        <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
+        <ul className="mt-3 space-y-2">
+          <li>
+            <Link to="/fasting" className={linkClass}>
+              The fasting calendar, day by day
+            </Link>
+          </li>
+          <li>
+            <Link to="/ember-days" className={linkClass}>
+              Ember Days 2026–2027: dates and rules
+            </Link>
+          </li>
+          <li>
+            <Link to="/advent" className={linkClass}>
+              How to fast in Advent
+            </Link>
+          </li>
+          <li>
+            <Link to="/essays/$slug" params={{ slug: "fasting-is-not-keto" }} className={linkClass}>
+              Fasting is not keto
+            </Link>
+          </li>
+        </ul>
+        <p className="mt-6">
+          If the household budget is what crowds out the season, the sister site{" "}
+          <a href={sisterHref} className={linkClass} target="_blank" rel="noopener noreferrer">
+            {SISTER.name}
+          </a>{" "}
+          has calculators and writing for that side of the house.
+        </p>
+      </div>
+    </main>
+  );
+}
