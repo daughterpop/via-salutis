@@ -91,7 +91,7 @@ function LentPage() {
       <GuideSection title="What the Church requires">
         <ul className="list-disc space-y-2 pl-5">
           <li>
-            <strong>Fast days:</strong> Ash Wednesday and Good Friday only. Catholics ages 18 to 59 in ordinary health take one full meal and two smaller meals that together do not equal the full meal. Nothing is eaten between meals.
+            <strong>Fast days:</strong> Ash Wednesday and Good Friday only. Catholics ages 18 to 59 in ordinary health take one full meal and two smaller meals that together do not equal the full meal. Solid food is not taken between meals; liquids are allowed.
           </li>
           <li>
             <strong>Abstinence:</strong> From meat on Ash Wednesday, Good Friday, and every Friday of Lent for those 14 and older. In Lent there is no substitute penance for Friday abstinence.
@@ -103,7 +103,7 @@ function LentPage() {
             <strong>The Eucharistic fast</strong> remains one hour before Holy Communion.
           </li>
           <li>
-            Those who are sick, pregnant, nursing, elderly, or for whom food is already a difficulty are not bound. The Church has always dispensed.
+            Those 60 and older are not bound to fast. The sick, those who are pregnant or nursing, and anyone for whom food is already a difficulty are excused, and a pastor can dispense for a just reason.
           </li>
         </ul>
       </GuideSection>
