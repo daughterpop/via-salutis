@@ -147,6 +147,12 @@ function FastingPage() {
         <h2 className="font-semibold text-fg">The seasons</h2>
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
           <li>
+            <Link to="/lent" className="font-medium text-accent hover:underline">
+              Lent 2027: Catholic fasting rules and dates
+            </Link>
+            : Ash Wednesday, Good Friday, and what the Church requires.
+          </li>
+          <li>
             <Link to="/advent" className="font-medium text-accent hover:underline">
               How to fast in Advent
             </Link>

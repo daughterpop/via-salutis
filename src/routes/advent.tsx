@@ -239,6 +239,11 @@ function AdventPage() {
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
           <li>
+            <Link to="/lent" className={linkClass}>
+              Lent 2027: Catholic fasting rules and dates
+            </Link>
+          </li>
+          <li>
             <Link to="/ember-days" className={linkClass}>
               Ember Days 2026–2027: dates and rules
             </Link>
