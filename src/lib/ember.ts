@@ -16,6 +16,25 @@ export type EmberEdition = {
 
 export const EMBER_EDITIONS: EmberEdition[] = [
   {
+    slug: "comfort-the-weary",
+    issue: 8,
+    title: "Comfort the weary",
+    lede: "Isaiah calls for comfort on the Second Sunday of Advent. This week the household keeps Friday ordinary, feeds the table from what is already there, and hears the Lord speak tenderly to a tired house.",
+    dateLabel: "December 6, 2026",
+    sundayLabel: "Second Sunday of Advent",
+    lanes: [
+      { lane: "fast", title: "Friday, December 11: ordinary abstinence from meat. Preparation does not mean a harder fast." },
+      { lane: "food", title: "Set the ordinary table from the pantry already stocked. Advent does not demand a new cuisine." },
+      { lane: "prayer", title: "Comfort, give comfort to my people, says your God." },
+    ],
+    body: [
+      "Isaiah does not wait for the house to finish its lists before he speaks. Comfort, give comfort to my people, says your God. Speak tenderly to Jerusalem. The Advent week often feels the opposite: one more concert, one more package, one more late night while the children are already in bed. The Lord does not ask the parent to invent a stricter rule. He asks the house to hear the tender word already given.",
+      "Friday, December 11, remains ordinary abstinence for Latin-rite Catholics fourteen and older. No meat. That is the straight path the household can actually make. The Church requires nothing more in Advent. Those who are ill, pregnant, or nursing are not asked to add penance on top of what the body already carries. The Immaculate Conception falls on Tuesday, a holy day of obligation; get the house to Mass if it can, and let Friday stay the small, known offering that does not crowd the rest of the week.",
+      "John appeared in the desert clothed in camel’s hair and fed on locusts and wild honey. The household does not need that diet. It needs ordinary food on the table so parents and children can still rise for the Rosary or reach Mass on the holy day. The psalm asks, Lord, let us see your kindness, and grant us your salvation. That kindness looks like a supper already in the house, a bedtime that does not slide further into the night, and the prayer said before the lights go out. Prepare the way by keeping what was already asked.",
+      "From the cellar: Thrive Market offers forty percent off a first order — ordinary groceries for the table that is already set, not a new rule of life.",
+    ],
+  },
+  {
     slug: "oil-already-in-hand",
     issue: 7,
     title: "Oil already in hand",
