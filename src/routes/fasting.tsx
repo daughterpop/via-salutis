@@ -147,6 +147,12 @@ function FastingPage() {
         <h2 className="font-semibold text-fg">The seasons</h2>
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
           <li>
+            <Link to="/christmas" className="font-medium text-accent hover:underline">
+              Christmas season and Epiphany 2026–2027
+            </Link>
+            : dates, holy days, and what the Church asks in the feast.
+          </li>
+          <li>
             <Link to="/lent" className="font-medium text-accent hover:underline">
               Lent 2027: Catholic fasting rules and dates
             </Link>
