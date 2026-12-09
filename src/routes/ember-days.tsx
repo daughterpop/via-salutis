@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { GuideFaqList, GuideSection, linkClass } from "@/components/guide";
-import { SubscribeForm } from "@/components/subscribe-form";
+import { SeasonalSignup } from "@/components/seasonal-signup";
 import { GUIDE_UPDATED, guideHead, type GuideFaq } from "@/lib/seo";
 
 const FAQS: GuideFaq[] = [
@@ -98,6 +98,8 @@ function EmberDaysPage() {
         </p>
       </GuideSection>
 
+      <SeasonalSignup guide="ember-days" />
+
       <GuideSection title="A short history">
         <p>
           The Ember days are Roman in origin. The Latin name is <em>Quattuor Tempora</em>, the four times, and they
@@ -183,7 +185,7 @@ function EmberDaysPage() {
         <p className="text-base leading-relaxed text-fg/90">
           The Sunday letter here is named for these days: one fast, one food, and one prayer for the week ahead.
         </p>
-        <SubscribeForm />
+        <SeasonalSignup guide="ember-days" />
       </div>
 
       <div className="mt-10 border-t border-border pt-8 text-sm text-muted">

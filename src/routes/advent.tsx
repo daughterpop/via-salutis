@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { GuideFaqList, GuideSection, linkClass } from "@/components/guide";
 import { SubscribeForm } from "@/components/subscribe-form";
+import { SeasonalSignup } from "@/components/seasonal-signup";
 import { GUIDE_UPDATED, guideHead, type GuideFaq } from "@/lib/seo";
 import { SISTER } from "@/lib/site";
 import { withUtm } from "@/lib/utm";
@@ -126,6 +127,8 @@ function AdventPage() {
           </li>
         </ul>
       </GuideSection>
+
+      <SeasonalSignup guide="advent" />
 
       <GuideSection title="What is traditional, and optional">
         <p>

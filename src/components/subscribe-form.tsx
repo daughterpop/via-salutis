@@ -3,8 +3,18 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { formatIssue, latestEdition } from "@/lib/ember";
 import { isKitGuardMessage, kitEnabled, LEAD_MAGNET, subscribe } from "@/lib/kit";
+import { cn } from "@/lib/utils";
 
-export function SubscribeForm() {
+/** Optional seasonal copy for the signup card. Defaults keep the current Advent-plan offer. */
+export type SubscribeCopy = {
+  eyebrow?: string;
+  title: string;
+  blurb: string;
+  button?: string;
+  successNote?: string;
+};
+
+export function SubscribeForm({ copy, compact = false }: { copy?: SubscribeCopy; compact?: boolean } = {}) {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -46,8 +56,25 @@ export function SubscribeForm() {
   };
 
   return (
-    <div className="mx-auto mt-8 w-full max-w-md rounded-2xl bg-surface p-6 text-center shadow-md sm:mt-12 sm:p-8">
-      {kit ? (
+    <div
+      className={cn(
+        "mx-auto w-full rounded-2xl bg-surface text-center shadow-md",
+        compact
+          ? "mt-10 max-w-2xl border border-border p-5 sm:p-6"
+          : "mt-8 max-w-md p-6 sm:mt-12 sm:p-8",
+      )}
+    >
+      {kit && copy ? (
+        <>
+          {copy.eyebrow && (
+            <p className="mb-2 text-[10px] font-semibold uppercase tracking-[1.5px] text-gold">{copy.eyebrow}</p>
+          )}
+          <h2 className={cn("mb-3 font-display font-semibold", compact ? "text-xl sm:text-2xl" : "text-2xl sm:text-3xl")}>
+            {copy.title}
+          </h2>
+          <p className="mb-6 text-sm text-muted sm:text-base">{copy.blurb}</p>
+        </>
+      ) : kit ? (
         <>
           <p className="mb-2 text-[10px] font-semibold uppercase tracking-[1.5px] text-gold">Free printable</p>
           <h2 className="mb-3 font-display text-2xl font-semibold sm:text-3xl">{LEAD_MAGNET.title}</h2>
@@ -74,7 +101,7 @@ export function SubscribeForm() {
           />
         </div>
       ) : !submitted ? (
-        <div className="space-y-4">
+        <div className={compact ? "mx-auto max-w-md space-y-3" : "space-y-4"}>
           <input
             type="email"
             aria-label="Email address"
@@ -90,9 +117,14 @@ export function SubscribeForm() {
           <button
             onClick={() => void handleSubscribe()}
             disabled={!email.includes("@") || loading}
-            className="flex w-full items-center justify-center gap-2 rounded-2xl bg-accent px-6 py-3 text-base text-surface hover:bg-accent-hover disabled:opacity-50 sm:px-8 sm:py-4 sm:text-lg"
+            className={cn(
+              "flex w-full items-center justify-center gap-2 bg-accent text-surface hover:bg-accent-hover disabled:opacity-50",
+              compact
+                ? "rounded-xl px-6 py-3 text-base"
+                : "rounded-2xl px-6 py-3 text-base sm:px-8 sm:py-4 sm:text-lg",
+            )}
           >
-            {loading ? "Sending…" : kit ? "Send me the plan" : "Subscribe"} <ArrowRight size={20} />
+            {loading ? "Sending…" : kit ? (copy?.button ?? "Send me the plan") : "Subscribe"} <ArrowRight size={20} />
           </button>
           <p className="text-xs text-muted">Unsubscribe anytime. No spam.</p>
         </div>
@@ -103,7 +135,7 @@ export function SubscribeForm() {
           </p>
           {kit && (
             <p className="mb-4 text-center text-sm text-muted">
-              Confirm your address and the Advent plan comes in the next email.
+              {copy?.successNote ?? "Confirm your address and the Advent plan comes in the next email."}
             </p>
           )}
           <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">

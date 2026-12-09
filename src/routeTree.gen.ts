@@ -18,12 +18,14 @@ import { Route as EmberDaysRouteImport } from './routes/ember-days'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FastingRouteImport } from './routes/fasting'
 import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
+import { Route as LentRouteImport } from './routes/lent'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as ShopRouteImport } from './routes/shop'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as EmberSlugRouteImport } from './routes/ember.$slug'
 import { Route as EssaysIndexRouteImport } from './routes/essays.index'
 import { Route as EssaysSlugRouteImport } from './routes/essays.$slug'
+import { Route as GoSlugRouteImport } from './routes/go.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -70,6 +72,11 @@ const FeedDotxmlRoute = FeedDotxmlRouteImport.update({
   path: '/feed.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LentRoute = LentRouteImport.update({
+  id: '/lent',
+  path: '/lent',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
   id: '/robots.txt',
   path: '/robots.txt',
@@ -100,6 +107,11 @@ const EssaysSlugRoute = EssaysSlugRouteImport.update({
   path: '/essays/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GoSlugRoute = GoSlugRouteImport.update({
+  id: '/go/$slug',
+  path: '/go/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -111,11 +123,13 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRoute
   '/fasting': typeof FastingRoute
   '/feed.xml': typeof FeedDotxmlRoute
+  '/lent': typeof LentRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/shop': typeof ShopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/ember/$slug': typeof EmberSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
+  '/go/$slug': typeof GoSlugRoute
   '/essays/': typeof EssaysIndexRoute
 }
 export interface FileRoutesByTo {
@@ -128,11 +142,13 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/fasting': typeof FastingRoute
   '/feed.xml': typeof FeedDotxmlRoute
+  '/lent': typeof LentRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/shop': typeof ShopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/ember/$slug': typeof EmberSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
+  '/go/$slug': typeof GoSlugRoute
   '/essays': typeof EssaysIndexRoute
 }
 export interface FileRoutesById {
@@ -146,11 +162,13 @@ export interface FileRoutesById {
   '/faq': typeof FaqRoute
   '/fasting': typeof FastingRoute
   '/feed.xml': typeof FeedDotxmlRoute
+  '/lent': typeof LentRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/shop': typeof ShopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/ember/$slug': typeof EmberSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
+  '/go/$slug': typeof GoSlugRoute
   '/essays/': typeof EssaysIndexRoute
 }
 export interface FileRouteTypes {
@@ -165,11 +183,13 @@ export interface FileRouteTypes {
     | '/faq'
     | '/fasting'
     | '/feed.xml'
+    | '/lent'
     | '/robots.txt'
     | '/shop'
     | '/sitemap.xml'
     | '/ember/$slug'
     | '/essays/$slug'
+    | '/go/$slug'
     | '/essays/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -182,11 +202,13 @@ export interface FileRouteTypes {
     | '/faq'
     | '/fasting'
     | '/feed.xml'
+    | '/lent'
     | '/robots.txt'
     | '/shop'
     | '/sitemap.xml'
     | '/ember/$slug'
     | '/essays/$slug'
+    | '/go/$slug'
     | '/essays'
   id:
     | '__root__'
@@ -199,11 +221,13 @@ export interface FileRouteTypes {
     | '/faq'
     | '/fasting'
     | '/feed.xml'
+    | '/lent'
     | '/robots.txt'
     | '/shop'
     | '/sitemap.xml'
     | '/ember/$slug'
     | '/essays/$slug'
+    | '/go/$slug'
     | '/essays/'
   fileRoutesById: FileRoutesById
 }
@@ -217,10 +241,12 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRoute
   FastingRoute: typeof FastingRoute
   FeedDotxmlRoute: typeof FeedDotxmlRoute
+  LentRoute: typeof LentRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   ShopRoute: typeof ShopRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   EssaysSlugRoute: typeof EssaysSlugRoute
+  GoSlugRoute: typeof GoSlugRoute
   EssaysIndexRoute: typeof EssaysIndexRoute
 }
 
@@ -289,6 +315,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FeedDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/lent': {
+      id: '/lent'
+      path: '/lent'
+      fullPath: '/lent'
+      preLoaderRoute: typeof LentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/robots.txt': {
       id: '/robots.txt'
       path: '/robots.txt'
@@ -331,6 +364,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EssaysSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/go/$slug': {
+      id: '/go/$slug'
+      path: '/go/$slug'
+      fullPath: '/go/$slug'
+      preLoaderRoute: typeof GoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -354,10 +394,12 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRoute,
   FastingRoute: FastingRoute,
   FeedDotxmlRoute: FeedDotxmlRoute,
+  LentRoute: LentRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   ShopRoute: ShopRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   EssaysSlugRoute: EssaysSlugRoute,
+  GoSlugRoute: GoSlugRoute,
   EssaysIndexRoute: EssaysIndexRoute,
 }
 export const routeTree = rootRouteImport

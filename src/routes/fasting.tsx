@@ -3,6 +3,7 @@ import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { allEmberDays, MONTHS, civilNow, monthGrid, ruleForDate, type DayRule } from "@/lib/fasting";
 import { cn } from "@/lib/utils";
+import { SeasonalSignup } from "@/components/seasonal-signup";
 
 export const Route = createFileRoute("/fasting")({
   head: () =>
@@ -111,6 +112,8 @@ function FastingPage() {
         </div>
       </div>
 
+      <SeasonalSignup guide="fasting" />
+
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <section className="rounded-2xl border border-border bg-surface p-5">
           <h2 className="font-semibold text-fg">The floor</h2>
@@ -166,6 +169,8 @@ function FastingPage() {
           </li>
         </ul>
       </section>
+
+      <SeasonalSignup guide="fasting" />
 
       <p className="mt-8 text-sm text-muted">
         Next:{" "}
