@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { GuideFaqList, GuideSection, linkClass } from "@/components/guide";
-import { SubscribeForm } from "@/components/subscribe-form";
+import { SeasonalSignup } from "@/components/seasonal-signup";
 import { guideHead, type GuideFaq } from "@/lib/seo";
 import { SISTER } from "@/lib/site";
 import { withUtm } from "@/lib/utm";
@@ -88,6 +88,8 @@ function LentPage() {
         </p>
       </GuideSection>
 
+      <SeasonalSignup guide="lent" />
+
       <GuideSection title="What the Church requires">
         <ul className="list-disc space-y-2 pl-5">
           <li>
@@ -141,7 +143,7 @@ function LentPage() {
         <p className="text-base leading-relaxed text-fg/90">
           Ember is a short Sunday letter: one fast, one food, and one prayer for the week ahead. It keeps the season with you.
         </p>
-        <SubscribeForm />
+        <SeasonalSignup guide="lent" />
       </div>
 
       <div className="mt-10 border-t border-border pt-8 text-sm leading-relaxed text-muted">

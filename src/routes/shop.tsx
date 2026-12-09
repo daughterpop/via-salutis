@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { ExternalLink } from "lucide-react";
 import { liveReferrals, recommendedReferrals } from "@/lib/referrals";
+import { goPath } from "@/lib/referral-go";
 import { SISTER } from "@/lib/site";
 import { withUtm } from "@/lib/utm";
 
@@ -41,9 +42,9 @@ function ShopPage() {
             <h3 className="mt-2 text-lg font-semibold text-fg">{item.cardEyebrow}</h3>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{item.cardBody}</p>
             <a
-              href={item.href}
+              href={goPath(item.id)}
               target="_blank"
-              rel="noopener noreferrer sponsored"
+              rel="sponsored nofollow noopener"
               className="mt-4 inline-flex items-center gap-2 self-start rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-surface hover:bg-accent-hover"
             >
               {item.cardCta}

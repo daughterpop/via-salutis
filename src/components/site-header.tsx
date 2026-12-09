@@ -2,6 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { ExternalLink, Gift } from "lucide-react";
 import { NAV } from "@/lib/site";
 import { getReferral } from "@/lib/referrals";
+import { goPath } from "@/lib/referral-go";
 import { cn } from "@/lib/utils";
 
 function navActive(pathname: string, to: string) {
@@ -60,9 +61,9 @@ export function SiteHeader({ showReferralStrip = true }: { showReferralStrip?: b
               </span>
             </div>
             <a
-              href={referral.href}
+              href={goPath(referral.id)}
               target="_blank"
-              rel="noopener noreferrer sponsored"
+              rel="sponsored nofollow noopener"
               className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-surface px-4 py-1.5 text-sm font-semibold text-accent hover:bg-accent-soft"
             >
               {referral.stripCta}
