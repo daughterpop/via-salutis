@@ -16,22 +16,23 @@ export type EmberEdition = {
 
 export const EMBER_EDITIONS: EmberEdition[] = [
   {
-    slug: "faithful-in-small-matters",
+    slug: "rejoice-always",
     issue: 8,
-    title: "Faithful in small matters",
-    lede: "The master returns and settles accounts with what was already given. This week the household keeps the Friday it knows, feeds the table from the hands that are already working, and stays awake with the small talent that was never buried.",
-    dateLabel: "November 15, 2026",
-    sundayLabel: "33rd Sunday in Ordinary Time",
+    title: "Rejoice always",
+    lede: "Gaudete Sunday lights the rose candle while the house still waits. This week keeps Friday ordinary, sets the table with what is already there, and lets the body hear the command that does not wait for a quieter schedule.",
+    dateLabel: "December 13, 2026",
+    sundayLabel: "Third Sunday of Advent",
     lanes: [
-      { lane: "fast", title: "Friday, November 20: abstinence from meat. The one talent is already in the house." },
-      { lane: "food", title: "The worthy wife puts ordinary food on the table. The house does not wait for a perfect week to eat." },
-      { lane: "prayer", title: "Well done, my good and faithful servant. Since you were faithful in small matters, I will give you great responsibilities. Come, share your master’s joy." },
+      { lane: "fast", title: "Friday, December 18: ordinary abstinence from meat. The rose does not cancel the Friday." },
+      { lane: "food", title: "Set the table from what the pantry already holds. The hungry are filled with good things already given." },
+      { lane: "prayer", title: "Rejoice always. Pray without ceasing. In all circumstances give thanks." },
     ],
     body: [
-      "The parable does not begin with a new gift. The master calls the servants and entrusts what he already owns. To one five, to another two, to one the single talent. Then he leaves. The two who trade do it immediately. The third digs a hole. A household knows the hole. It is the week that says the rule can wait until the schedule clears, or until the children sleep through the night, or until after the holiday travel. Friday, November 20, is the talent already counted. Latin-rite Catholics fourteen and older abstain from meat. Outside Lent a bishop-approved penance may replace it. Illness, pregnancy, and nursing ask enough; the Church does not require more of them.",
-      "Proverbs places the same work in a house. The woman of worth obtains wool and flax and works with her hands. She rises while it is still night to set food for her household. She opens her hands to the poor. Charm is deceptive; the one who fears the Lord is praised. The fruit of her hands is the supper that is already possible, not a menu that requires a new order. Psalm 128 sees the wife as a fruitful vine and the children as olive plants around the table. The table is the place the talent is put to use.",
-      "Paul tells the Thessalonians they are not in darkness. The day of the Lord comes like a thief, but those who are children of the light stay alert and sober. Remain in me, the Alleluia says, and you will bear fruit. The fruit this week is the ordinary Friday kept, the ordinary meal eaten, the ordinary hour of sleep protected so the house can still reach Mass. The master does not ask for the talent that was never given. He asks for the one that was. Faithful in that small matter is already the share in his joy.",
-      "From the cellar: Thrive Market offers forty percent off a first order in the shop — ordinary food for a thin pantry, not a new rule.",
+      "Rejoice always. Pray without ceasing. In all circumstances give thanks, for this is the will of God for you in Christ Jesus. The command from the second reading does not arrive after the shopping is finished or after the children sleep through the night. It comes on the Sunday when the rose candle is lit and the week ahead is still ordinary.",
+      "Friday, December 18, remains the ordinary abstinence from meat for Latin-rite Catholics fourteen and older. Outside Lent the United States permits a bishop-approved penance in its place. Those who are ill, pregnant, or nursing are not asked to add a harder fast; the body already carrying enough does not need a new rule to prove it can rejoice. The traditional Ember Friday falls on the same day, but the house keeps what is already known.",
+      "The Magnificat says he has filled the hungry with good things and sent the rich away empty. A household answers by putting ordinary food on the table this week — whatever is already in the house — rather than waiting for a better menu before the meal can begin. The body that is commanded to rejoice still needs supper and sleep.",
+      "May the God of peace make you perfectly holy and may you entirely, spirit, soul, and body, be preserved blameless for the coming of our Lord Jesus Christ. The one who calls you is faithful, and he will also accomplish it. The light has already been testified to; the house does not have to become the light first.",
+      "From the cellar: Transition offers one month free of swim, bike, and run plans for a household that trains — a tool for the work, not a substitute for the Friday or the prayer.",
     ],
   },
   {
