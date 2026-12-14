@@ -65,6 +65,9 @@ function LentPage() {
             <strong>Ash Wednesday:</strong> February 10. Fast and abstinence for those bound.
           </li>
           <li>
+            <strong>First Sunday of Lent:</strong> February 14.
+          </li>
+          <li>
             <strong>Fridays of Lent:</strong> February 12, 19, 26; March 5, 12, and 26 (Good Friday). Abstinence from meat. March 19 is the Solemnity of St. Joseph, so abstinence is lifted.
           </li>
           <li>
@@ -84,7 +87,11 @@ function LentPage() {
           </li>
         </ul>
         <p>
-          The traditional Ember days of Lent fall on Wednesday, February 17; Friday, February 19; and Saturday, February 20. They are voluntary in the United States.
+          The traditional{" "}
+          <Link to="/ember-days" className={linkClass}>
+            Ember days
+          </Link>{" "}
+          of Lent fall on Wednesday, February 17; Friday, February 19; and Saturday, February 20. They are voluntary in the United States.
         </p>
       </GuideSection>
 

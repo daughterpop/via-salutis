@@ -17,7 +17,7 @@ const FAQS: GuideFaq[] = [
   },
   {
     q: "When is Advent in 2026?",
-    a: "Advent 2026 begins on Sunday, November 29, and ends on the evening of Thursday, December 24, when the Christmas season begins with the Vigil Mass.",
+    a: "Advent 2026 began on Sunday, November 29, and ends on the evening of Thursday, December 24, when the Christmas season begins with the Vigil Mass.",
   },
   {
     q: "Is there abstinence on Christmas Day 2026?",
