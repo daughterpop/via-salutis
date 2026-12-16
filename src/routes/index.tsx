@@ -52,8 +52,8 @@ function Home() {
             See this week’s fast
           </Link>
           <p className="mt-5 text-sm text-muted">
-            <Link to="/advent" className="font-medium text-accent underline-offset-2 hover:underline">
-              Fasting in Advent
+            <Link to="/christmas" className="font-medium text-accent underline-offset-2 hover:underline">
+              Christmas season
             </Link>
             <span className="text-border"> · </span>
             <Link to="/lent" className="font-medium text-accent underline-offset-2 hover:underline">
@@ -78,17 +78,16 @@ function Home() {
       <div className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 sm:py-12">
         <div className="rounded-2xl border border-accent-soft bg-accent-soft/40 p-5 sm:p-6">
           <p className="text-[10px] font-semibold uppercase tracking-[1.5px] text-accent">The season</p>
-          <h2 className="mt-1 text-lg font-semibold text-fg">Advent began Sunday, November 29</h2>
+          <h2 className="mt-1 text-lg font-semibold text-fg">Christmas Time begins December 25</h2>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            No fast is required, but Fridays still count and the December Ember days fall on the 16th, 18th, and
-            19th.
+            No fast is required. Epiphany in the U.S. is Sunday, January 3, 2027. The season ends with the Baptism of the Lord on January 10.
           </p>
           <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            <Link to="/advent" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
-              How to fast in Advent <ArrowRight size={14} />
+            <Link to="/christmas" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
+              Christmas season and Epiphany <ArrowRight size={14} />
             </Link>
-            <Link to="/ember-days" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
-              Ember Days dates and rules <ArrowRight size={14} />
+            <Link to="/lent" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
+              Lent 2027 dates and rules <ArrowRight size={14} />
             </Link>
           </div>
         </div>
