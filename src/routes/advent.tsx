@@ -133,7 +133,7 @@ function AdventPage() {
       <GuideSection title="What is traditional, and optional">
         <p>
           In parts of the early Church, especially in Gaul, Advent was kept as a lesser Lent. It began after the
-          feast of St. Martin on November 11 and was sometimes called St. Martin&rsquo;s Lent, with fasting on
+          feast of St. Martin on November 11 and was sometimes called St. Martin’s Lent, with fasting on
           several days of each week. Over the centuries the discipline was relaxed. Until the reforms of 1966,
           Latin Catholics still kept Christmas Eve as a day of fast and abstinence.
         </p>
@@ -144,7 +144,7 @@ function AdventPage() {
           </Link>{" "}
           remain on the traditional calendar: in 2026, Wednesday, December 16, Friday, December 18, and Saturday,
           December 19. They are no longer required in the U.S., but they are a good place to put a voluntary fast.
-          Eastern Catholics keep the Nativity Fast from November 15 according to their own Church&rsquo;s discipline.
+          Eastern Catholics keep the Nativity Fast from November 15 according to their own Church’s discipline.
         </p>
         <p>None of this binds. All of it is open to anyone who wants to prepare more seriously for Christmas.</p>
       </GuideSection>
@@ -241,6 +241,11 @@ function AdventPage() {
       <div className="mt-10 border-t border-border pt-8 text-sm leading-relaxed text-muted">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
+          <li>
+            <Link to="/christmas" className={linkClass}>
+              Christmas season and Epiphany 2026–2027
+            </Link>
+          </li>
           <li>
             <Link to="/lent" className={linkClass}>
               Lent 2027: Catholic fasting rules and dates

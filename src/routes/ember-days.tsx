@@ -137,7 +137,7 @@ function EmberDaysPage() {
 
       <GuideSection title="What applies now">
         <p>
-          In the 1969 reform of the calendar, Ember and Rogation days were left to each bishops&rsquo; conference
+          In the 1969 reform of the calendar, Ember and Rogation days were left to each bishops’ conference
           to set as it judged best. The U.S. bishops have not made them obligatory. No one in the U.S. is bound to
           fast on an Ember day, and skipping one is no sin.
         </p>
@@ -161,7 +161,7 @@ function EmberDaysPage() {
             seminarians.
           </li>
           <li>Pray at supper for the priests of your parish and for those who will be ordained.</li>
-          <li>Thank God for the season&rsquo;s food, and give what the fast saves to the poor.</li>
+          <li>Thank God for the season’s food, and give what the fast saves to the poor.</li>
           <li>Go to a weekday Mass on one of the days if you can.</li>
         </ul>
         <p className="text-sm text-muted">
@@ -172,6 +172,10 @@ function EmberDaysPage() {
           The December Ember days fall in the third week of Advent. For the rest of the season, see{" "}
           <Link to="/advent" className={linkClass}>
             how to fast in Advent
+          </Link>
+          . For the days after Christmas, see{" "}
+          <Link to="/christmas" className={linkClass}>
+            the Christmas season and Epiphany
           </Link>
           .
         </p>
@@ -192,6 +196,11 @@ function EmberDaysPage() {
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
           <li>
+            <Link to="/christmas" className={linkClass}>
+              Christmas season and Epiphany 2026–2027
+            </Link>
+          </li>
+          <li>
             <Link to="/lent" className={linkClass}>
               Lent 2027: Catholic fasting rules and dates
             </Link>
@@ -208,7 +217,7 @@ function EmberDaysPage() {
           </li>
           <li>
             <Link to="/ember" className={linkClass}>
-              This week&rsquo;s Ember letter
+              This week’s Ember letter
             </Link>
           </li>
         </ul>
