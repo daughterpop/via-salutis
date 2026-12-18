@@ -33,4 +33,5 @@ export const GO_NAMES: Record<string, string> = {
   oura: "Oura",
   transition: "Transition",
   "form-swim": "FORM",
+  bulletproof: "Bulletproof",
 };
