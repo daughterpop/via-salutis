@@ -16,6 +16,25 @@ export type EmberEdition = {
 
 export const EMBER_EDITIONS: EmberEdition[] = [
   {
+    slug: "let-it-be-done",
+    issue: 8,
+    title: "Let it be done",
+    lede: "The angel has already spoken. This week the household answers with protected sleep, a plain table until the feast, and the same yes Mary gave before the Child arrived.",
+    dateLabel: "December 20, 2026",
+    sundayLabel: "Fourth Sunday of Advent",
+    lanes: [
+      { lane: "fast", title: "Friday, December 25 is Christmas. The feast replaces abstinence; keep the ordinary Friday next week." },
+      { lane: "food", title: "Keep the table plain this week. The feast is Friday; ordinary food is enough until then." },
+      { lane: "prayer", title: "Behold, I am the handmaid of the Lord. May it be done to me according to your word." },
+    ],
+    body: [
+      "The house is full of lists and the children are counting the days left. Gabriel has already arrived, and Mary has already answered. The word was spoken in Nazareth before the journey to Bethlehem, and the household can still say the same yes with what is already in its hands.",
+      "Sleep is the ordinary yes this week. Protect one hour so the parent can still reach Mass on Christmas morning without the body protesting. David wanted a house of cedar for the ark, but the Lord said the promise was already enough. The body does not need a cleared schedule before it can receive the Child.",
+      "Paul writes that God can strengthen you according to the gospel already proclaimed. Keep the table plain until Friday. Christmas falls on that day, so the feast replaces abstinence. Then let the feast be the feast. May it be done to me according to your word.",
+      "From the cellar: The Catholic Company takes ten dollars off a first order of seventy dollars or more \u2014 a prayer book for the remaining nights, not a substitute for the yes.",
+    ],
+  },
+  {
     slug: "oil-already-in-hand",
     issue: 7,
     title: "Oil already in hand",
@@ -28,8 +47,8 @@ export const EMBER_EDITIONS: EmberEdition[] = [
       { lane: "prayer", title: "Therefore, stay awake, for you know neither the day nor the hour." },
     ],
     body: [
-      "The children fall asleep first. Then the parent who meant to stay up for one more thing feels the same weight in the eyelids. Matthew’s ten virgins all grew drowsy while the bridegroom delayed. The wise ones had already brought flasks of oil. They had filled them before the delay arrived.",
-      "Wisdom says whoever watches for her at dawn shall not be disappointed. A house that keeps a settled bedtime is already watching — so morning prayer and the day’s work remain possible. Psalm 63 has the soul thirsting through the night watches. That thirst does not invent a new rule. It is why the flask needs oil before midnight arrives.",
+      "The children fall asleep first. Then the parent who meant to stay up for one more thing feels the same weight in the eyelids. Matthew\u2019s ten virgins all grew drowsy while the bridegroom delayed. The wise ones had already brought flasks of oil. They had filled them before the delay arrived.",
+      "Wisdom says whoever watches for her at dawn shall not be disappointed. A house that keeps a settled bedtime is already watching \u2014 so morning prayer and the day\u2019s work remain possible. Psalm 63 has the soul thirsting through the night watches. That thirst does not invent a new rule. It is why the flask needs oil before midnight arrives.",
       "Paul writes about those who have fallen asleep so the living will not grieve like those without hope. The same Lord who will raise the dead calls the living to stay ready. Therefore, stay awake, for you know neither the day nor the hour. Friday, November 13, is the oil already measured: Latin-rite Catholics fourteen and older abstain from meat. In the U.S. a bishop-approved penance may take its place outside Lent. Illness, pregnancy, and nursing already ask enough of the body; the Church does not pile a harder fast on top of them. Set out what the pantry already holds tonight. Keep Friday meatless, and leave the lamp alone.",
     ],
   },
@@ -46,10 +65,10 @@ export const EMBER_EDITIONS: EmberEdition[] = [
       { lane: "prayer", title: "Then repay to Caesar what belongs to Caesar and to God what belongs to God." },
     ],
     body: [
-      "The Pharisees bring a coin to trap him, and Jesus asks them to look at it. Whose image is this? Caesar’s, so it goes back to Caesar. The question underneath is one a household can ask at its own table: whose image is on us? The week has rightful claims — the job, the bills, the children’s schedules — and they deserve to be paid honestly. But the body was stamped with another image first, and it belongs to the One who made it. Friday, October 23, is a small coin returned to him. Latin-rite Catholics fourteen and older abstain from meat; in the U.S. a bishop-approved penance may take its place outside Lent. Those who are ill, pregnant, or nursing, and anyone for whom eating is already hard, are not asked to add anything. No one needs a stricter fast to prove the debt is serious.",
-      "Isaiah calls Cyrus the Lord’s anointed — a Persian king who did not know him, used anyway to bring the exiles home. That is consolation for a tired house. God does not wait for the family to become impressive before he works through it. Psalm 96 tells the nations to give the Lord glory and honor, and most weeks that glory is paid in small change: the dishes done, a child’s fever watched through the night, grace said over a plain supper.",
-      "Paul thanks God for the Thessalonians’ work of faith, labor of love, and endurance in hope. On World Mission Sunday the Church prays for those who carry the Gospel far from home, and a household can join them from where it stands. Say one Our Father for the missions before the week begins, and let Friday be the rest of the offering. Give Caesar his coin. Give God the one who bears his image.",
-      "From the cellar: The Catholic Company takes ten dollars off a first order of seventy dollars or more — Bibles and prayer books worth opening, never a substitute for the prayer itself.",
+      "The Pharisees bring a coin to trap him, and Jesus asks them to look at it. Whose image is this? Caesar\u2019s, so it goes back to Caesar. The question underneath is one a household can ask at its own table: whose image is on us? The week has rightful claims \u2014 the job, the bills, the children\u2019s schedules \u2014 and they deserve to be paid honestly. But the body was stamped with another image first, and it belongs to the One who made it. Friday, October 23, is a small coin returned to him. Latin-rite Catholics fourteen and older abstain from meat; in the U.S. a bishop-approved penance may take its place outside Lent. Those who are ill, pregnant, or nursing, and anyone for whom eating is already hard, are not asked to add anything. No one needs a stricter fast to prove the debt is serious.",
+      "Isaiah calls Cyrus the Lord\u2019s anointed \u2014 a Persian king who did not know him, used anyway to bring the exiles home. That is consolation for a tired house. God does not wait for the family to become impressive before he works through it. Psalm 96 tells the nations to give the Lord glory and honor, and most weeks that glory is paid in small change: the dishes done, a child\u2019s fever watched through the night, grace said over a plain supper.",
+      "Paul thanks God for the Thessalonians\u2019 work of faith, labor of love, and endurance in hope. On World Mission Sunday the Church prays for those who carry the Gospel far from home, and a household can join them from where it stands. Say one Our Father for the missions before the week begins, and let Friday be the rest of the offering. Give Caesar his coin. Give God the one who bears his image.",
+      "From the cellar: The Catholic Company takes ten dollars off a first order of seventy dollars or more \u2014 Bibles and prayer books worth opening, never a substitute for the prayer itself.",
     ],
   },
   {
@@ -65,11 +84,11 @@ export const EMBER_EDITIONS: EmberEdition[] = [
       { lane: "prayer", title: "Behold, I have prepared my banquet, and everything is ready; come to the feast." },
     ],
     body: [
-      "Friday, October 16, is ordinary abstinence: from fourteen on, no meat. That is the wedding garment the house can actually put on this week — small, repeatable, already known. Do not add a harder fast to prove seriousness. Pregnant and nursing mothers, the sick, and anyone for whom food is already a war are not called to more.",
-      "Isaiah sees a mountain where the Lord of hosts provides rich food and choice wines for all peoples, and destroys the veil that covers the nations. Matthew puts the same abundance in a king’s house: the calves and fattened cattle are killed, everything is ready, come. The ones who refuse go to the farm or the business. A household knows that refusal. The week fills with screens, the drive-thru bag lands on the counter at six, sleep is traded for one more thing that feels urgent, and Mass becomes the errand that can wait.",
+      "Friday, October 16, is ordinary abstinence: from fourteen on, no meat. That is the wedding garment the house can actually put on this week \u2014 small, repeatable, already known. Do not add a harder fast to prove seriousness. Pregnant and nursing mothers, the sick, and anyone for whom food is already a war are not called to more.",
+      "Isaiah sees a mountain where the Lord of hosts provides rich food and choice wines for all peoples, and destroys the veil that covers the nations. Matthew puts the same abundance in a king\u2019s house: the calves and fattened cattle are killed, everything is ready, come. The ones who refuse go to the farm or the business. A household knows that refusal. The week fills with screens, the drive-thru bag lands on the counter at six, sleep is traded for one more thing that feels urgent, and Mass becomes the errand that can wait.",
       "Philippians is the other half of the lesson: the secret of being well fed and of going hungry, of living in abundance and of being in need. The body does not have to be optimized before it can answer the call. Contentment is learned in the ordinary circumstance, not after the schedule clears.",
       "Psalm 23 leads the household beside restful waters and refreshes the soul. Protect one hour of sleep so the house can still reach Mass and Compline. Begin the meal with the sign of the cross. Keep Friday. Come. Many are invited; the few who are chosen are the ones who show up in what they already have.",
-      "From the cellar: Oura rings are ten percent off in the shop — a tool for thin nights, not the garment."
+      "From the cellar: Oura rings are ten percent off in the shop \u2014 a tool for thin nights, not the garment."
     ],
   },
   {
@@ -85,11 +104,11 @@ export const EMBER_EDITIONS: EmberEdition[] = [
       { lane: "prayer", title: "Have no anxiety at all, but in everything, by prayer and petition, with thanksgiving, make your requests known to God." },
     ],
     body: [
-      "Friday, October 9: from fourteen on, no meat. That is the fruit at the proper time — not a seasonal challenge, not a way to make up for September, and not a second fast to prove seriousness. The memorial of Francis yields to this Sunday, so the house does not invent a feast exception and then let the real Friday slide. Pregnant and nursing mothers, the sick, and anyone for whom food is already a war are not called to more.",
-      "Isaiah’s friend had already done the work. He spaded the hillside, cleared the stones, planted the choicest vines, built a watchtower, and hewed a press. Then he looked for grapes and found wild ones. Matthew tells the same story from the gate: the landowner leased a finished vineyard, and when vintage came the tenants kept the produce and refused the son. A household can look like that in the first week of October. The rule is known. Friday is on the calendar. Sleep was named last month. And the week still comes in wild — late screens, the grocery list still unwritten Thursday night, a body anxious enough that Mass feels like one more errand.",
-      "Philippians is the prayer for a tired parent, and it is precise. Have no anxiety at all, but in everything, by prayer and petition, with thanksgiving, make your requests known to God. Then the peace of God that surpasses all understanding will guard your hearts and minds in Christ Jesus. The guarding is not a mood you manufacture after the children are down. It follows the handing over. Name the thing crowding sleep — the bill, the cough, the morning that starts too early — and give it before the meal, with thanks for the food actually on the table.",
-      "The face of the Lord is what restores the vine. Tonight, put one question to the house: what did keeping Friday cost — and was it worth it?",
-      "From the cellar: Thrive Market is forty percent off a first order in the shop — a restock for thin pantries, not a rule of life."
+      "Friday, October 9: from fourteen on, no meat. That is the fruit at the proper time \u2014 not a seasonal challenge, not a way to make up for September, and not a second fast to prove seriousness. The memorial of Francis yields to this Sunday, so the house does not invent a feast exception and then let the real Friday slide. Pregnant and nursing mothers, the sick, and anyone for whom food is already a war are not called to more.",
+      "Isaiah\u2019s friend had already done the work. He spaded the hillside, cleared the stones, planted the choicest vines, built a watchtower, and hewed a press. Then he looked for grapes and found wild ones. Matthew tells the same story from the gate: the landowner leased a finished vineyard, and when vintage came the tenants kept the produce and refused the son. A household can look like that in the first week of October. The rule is known. Friday is on the calendar. Sleep was named last month. And the week still comes in wild \u2014 late screens, the grocery list still unwritten Thursday night, a body anxious enough that Mass feels like one more errand.",
+      "Philippians is the prayer for a tired parent, and it is precise. Have no anxiety at all, but in everything, by prayer and petition, with thanksgiving, make your requests known to God. Then the peace of God that surpasses all understanding will guard your hearts and minds in Christ Jesus. The guarding is not a mood you manufacture after the children are down. It follows the handing over. Name the thing crowding sleep \u2014 the bill, the cough, the morning that starts too early \u2014 and give it before the meal, with thanks for the food actually on the table.",
+      "The face of the Lord is what restores the vine. Tonight, put one question to the house: what did keeping Friday cost \u2014 and was it worth it?",
+      "From the cellar: Thrive Market is forty percent off a first order in the shop \u2014 a restock for thin pantries, not a rule of life."
     ],
   },
   {
@@ -100,13 +119,13 @@ export const EMBER_EDITIONS: EmberEdition[] = [
     dateLabel: "September 27, 2026",
     sundayLabel: "26th Sunday in Ordinary Time",
     lanes: [
-      { lane: "fast", title: "Keep the Friday you already know. Meatless is the father’s will for the day, not a new resolution." },
+      { lane: "fast", title: "Keep the Friday you already know. Meatless is the father\u2019s will for the day, not a new resolution." },
       { lane: "food", title: "Put ordinary food on the table. The body that said yes to a protocol still needs supper." },
-      { lane: "prayer", title: "Which of the two did his father’s will? The one who changed his mind and went." },
+      { lane: "prayer", title: "Which of the two did his father\u2019s will? The one who changed his mind and went." },
     ],
     body: [
-      "Most households do not fail at the large ascesis. They fail at the second son’s first answer. The calendar fills with good intentions about sleep, screens, and meat, and the actual Friday arrives with nothing thawed, nothing planned, and the menu a question mark. The Gospel this Sunday does not praise the polished yes that never leaves the mouth. It praises the one who said no, then turned, and went into the vineyard. Ezekiel is blunt: the one who turns from the wickedness he has committed shall preserve his life. Philippians asks for the same mind that was in Christ, who emptied himself and became obedient. None of that requires a new stack or a recovery week. It requires the small obedience already on the books: no meat on Friday, a real meal, one hour of sleep protected so the house can still reach Mass and Compline.",
-      "Change your mind about the body this week the way the first son did. Stop treating the rule as optional once the week is hard. Mark the Friday. Feed the children without apology. The Lord does not wait for the optimized schedule. He waits for the one who finally goes. Go, then — the vineyard is the Friday in front of you."
+      "Most households do not fail at the large ascesis. They fail at the second son\u2019s first answer. The calendar fills with good intentions about sleep, screens, and meat, and the actual Friday arrives with nothing thawed, nothing planned, and the menu a question mark. The Gospel this Sunday does not praise the polished yes that never leaves the mouth. It praises the one who said no, then turned, and went into the vineyard. Ezekiel is blunt: the one who turns from the wickedness he has committed shall preserve his life. Philippians asks for the same mind that was in Christ, who emptied himself and became obedient. None of that requires a new stack or a recovery week. It requires the small obedience already on the books: no meat on Friday, a real meal, one hour of sleep protected so the house can still reach Mass and Compline.",
+      "Change your mind about the body this week the way the first son did. Stop treating the rule as optional once the week is hard. Mark the Friday. Feed the children without apology. The Lord does not wait for the optimized schedule. He waits for the one who finally goes. Go, then \u2014 the vineyard is the Friday in front of you."
 
     ],
   },
@@ -138,7 +157,7 @@ export const EMBER_EDITIONS: EmberEdition[] = [
     lanes: [
       { lane: "fast", title: "Mark Friday before the week fills. Meatless is the floor, not a brand." },
       { lane: "food", title: "The long-weekend spread is not a feast if Sunday was already enough." },
-      { lane: "prayer", title: "Whoever would save his life will lose it — including the optimized one." },
+      { lane: "prayer", title: "Whoever would save his life will lose it \u2014 including the optimized one." },
     ],
     body: [
       "Ordinary Time is where most of the Christian life actually happens. That is also where fasting dies: not in Lent, when everyone is talking about it, but on a random Friday in September when the parish fish fry is closed and the takeout containers are already stacked by the door.",
