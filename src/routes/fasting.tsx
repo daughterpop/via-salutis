@@ -8,8 +8,8 @@ import { SeasonalSignup } from "@/components/seasonal-signup";
 export const Route = createFileRoute("/fasting")({
   head: () =>
     pageHead({
-      title: "Catholic fasting calendar",
-      description: "Keep the Church’s fast: this week’s Friday abstinence, Ember days, Ash Wednesday, Good Friday, and the solemnities that lift abstinence — computed for the U.S. calendar.",
+      title: "Catholic Fasting and Abstinence Rules (U.S.)",
+      description: "Catholic fasting and abstinence rules in the U.S.: who fasts on Ash Wednesday and Good Friday, Friday abstinence, and a calendar that shows what each day asks.",
       path: "/fasting",
     }),
   component: FastingPage,
@@ -33,9 +33,9 @@ function FastingPage() {
   return (
     <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-12">
       <p className="text-sm font-medium text-accent">The rule</p>
-      <h1 className="mt-2 font-display text-3xl font-semibold text-fg sm:text-4xl">Keep the Church’s fast</h1>
+      <h1 className="mt-2 font-display text-3xl font-semibold text-fg sm:text-4xl">Catholic Fasting and Abstinence Rules (U.S.)</h1>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-        This is the calculator’s twin: one honest look at the week. Friday abstinence, Ember days, Lent.
+        A Catholic fasting calendar for the United States: one honest look at the week. Friday abstinence, Ember days, Lent.
         Not a cleanse. Not keto. If fasting has become a way to punish the body, stop — talk to a priest and a doctor.
       </p>
 
@@ -116,9 +116,11 @@ function FastingPage() {
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <section className="rounded-2xl border border-border bg-surface p-5">
-          <h2 className="font-semibold text-fg">The floor</h2>
+          <h2 className="font-semibold text-fg">Catholic fasting and abstinence rules</h2>
           <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
-            <li>Ages 14+: no meat on Fridays.</li>
+            <li>
+              Ages 14+: abstinence from meat on Ash Wednesday, Good Friday, and the Fridays of Lent. On Fridays outside Lent, the U.S. bishops permit another act of penance instead; keeping meatless Fridays all year is this house&rsquo;s rule, not a separate U.S. obligation.
+              </li>
             <li>Ages 18–59: Ash Wednesday and Good Friday are fast and abstinence.</li>
             <li>Eucharistic fast: one hour before Communion.</li>
             <li>
@@ -151,7 +153,7 @@ function FastingPage() {
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
           <li>
             <Link to="/lent" className="font-medium text-accent hover:underline">
-              Lent 2027: Catholic fasting rules and dates
+              Lent 2027 Dates, Catholic Fasting Rules &amp; Household Plan
             </Link>
             : Ash Wednesday, Good Friday, and what the Church requires.
           </li>
@@ -171,6 +173,17 @@ function FastingPage() {
       </section>
 
       <SeasonalSignup guide="fasting" />
+
+      <section className="mt-8 rounded-2xl border border-border bg-surface p-5">
+        <h2 className="font-semibold text-fg">Household staples &amp; tools</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">
+          For meatless Fridays and ordinary mornings,{" "}
+          <Link to="/shop" className="font-medium text-accent hover:underline">
+            the cellar
+          </Link>{" "}
+          lists what this house actually uses: prayer books and sacramentals from The Catholic Company, pantry staples from Thrive Market, Bulletproof coffee, and Oura for sleep. Referral terms are written in the open, and nothing there replaces the fast.
+        </p>
+      </section>
 
       <p className="mt-8 text-sm text-muted">
         Next:{" "}
