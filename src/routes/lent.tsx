@@ -27,9 +27,9 @@ const FAQS: GuideFaq[] = [
 export const Route = createFileRoute("/lent")({
   head: () =>
     guideHead({
-      title: "Lent 2027: Catholic fasting rules and dates",
+      title: "Lent 2027 Dates, Catholic Fasting Rules & Household Plan",
       description:
-        "Ash Wednesday February 10, Good Friday March 26, Easter March 28. What the Church requires for fasting and abstinence in Lent 2027, what is optional, and a plain household plan.",
+        "Lent 2027 dates: Ash Wednesday February 10, Good Friday March 26, Easter March 28. Catholic fasting and abstinence rules for the U.S., and a plain household plan.",
       path: "/lent",
       date: "2026-12-02",
       faqs: FAQS,
@@ -48,7 +48,7 @@ function LentPage() {
     <main className="mx-auto max-w-2xl px-4 py-10 sm:px-6 sm:py-12">
       <p className="text-sm font-medium text-accent">A Catholic guide · Lent 2027</p>
       <h1 className="mt-2 font-display text-3xl font-semibold leading-tight text-fg sm:text-4xl">
-        Lent 2027: Catholic fasting rules and dates
+        Lent 2027 Dates, Catholic Fasting Rules &amp; Household Plan
       </h1>
       <p className="mt-4 border-l-2 border-gold pl-4 text-sm leading-relaxed text-muted italic">
         Return to me with your whole heart. — Joel 2:12
@@ -59,7 +59,7 @@ function LentPage() {
         <strong>March 28</strong>. Below is what the Church in the United States asks, what is traditional and optional, and a simple way a household can keep the season.
       </p>
 
-      <GuideSection title="Key dates for Lent 2027">
+      <GuideSection title="Lent 2027 dates">
         <ul className="list-disc space-y-2 pl-5">
           <li>
             <strong>Ash Wednesday:</strong> February 10. Fast and abstinence for those bound.
@@ -97,7 +97,7 @@ function LentPage() {
 
       <SeasonalSignup guide="lent" />
 
-      <GuideSection title="What the Church requires">
+      <GuideSection title="Catholic fasting and abstinence rules for Lent">
         <ul className="list-disc space-y-2 pl-5">
           <li>
             <strong>Fast days:</strong> Ash Wednesday and Good Friday only. Catholics ages 18 to 59 in ordinary health take one full meal and two smaller meals that together do not equal the full meal. Solid food is not taken between meals; liquids are allowed.
@@ -126,7 +126,7 @@ function LentPage() {
         </p>
       </GuideSection>
 
-      <GuideSection title="A plain household plan">
+      <GuideSection title="A household plan for Lent 2027">
         <p>
           Children do not fast and are not bound to abstinence until 14. Give them small, concrete sacrifices they can keep and end gladly at Easter. Never take a meal from a child.
         </p>
@@ -152,6 +152,17 @@ function LentPage() {
         </p>
         <SeasonalSignup guide="lent" />
       </div>
+
+      <section className="mt-10 rounded-2xl border border-border bg-surface p-5">
+        <h2 className="font-display text-xl font-semibold text-fg">Household staples &amp; tools</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">
+          For meatless Fridays and the ordinary mornings of Lent,{" "}
+          <Link to="/shop" className={linkClass}>
+            the cellar
+          </Link>{" "}
+          lists what this house actually uses: prayer books and sacramentals from The Catholic Company, pantry staples from Thrive Market, and Bulletproof coffee. Referral terms are written in the open, and nothing there replaces the fast.
+        </p>
+      </section>
 
       <div className="mt-10 border-t border-border pt-8 text-sm leading-relaxed text-muted">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>

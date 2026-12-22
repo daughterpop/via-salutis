@@ -35,6 +35,20 @@ export const REFERRALS: Referral[] = [
     href: "https://rwrd.io/ref_O0T1BE2?c",
   },
   {
+    id: "bulletproof",
+    categories: ["food", "supplements"],
+    live: true,
+    inBanner: true,
+    stripHeadline: "15% off Bulletproof",
+    stripSub: " — coffee and collagen for the ordinary morning",
+    stripCta: "Shop Bulletproof",
+    cardEyebrow: "Coffee for an ordinary morning",
+    cardBody:
+      "Bulletproof sells coffee, collagen, and a few pantry staples. Use this referral link, or code DUSJMZYNL, for 15% off a first qualifying order.",
+    cardCta: "Get 15% off Bulletproof",
+    href: "https://www.bulletproof.com/collections/all?referral_code=DUSJMZYNL",
+  },
+  {
     id: "thrive-market",
     categories: ["food", "household"],
     live: true,
@@ -89,20 +103,6 @@ export const REFERRALS: Referral[] = [
       "FORM goggles put pace, distance, and stroke rate in your field of view. Useful for the swim you actually do at 5 a.m. before anyone else is up.",
     cardCta: "Get FORM goggles",
     href: "https://www.formswim.com/cart/40479402065991:1?attributes[referrerUserId]=019cf7d0-367d-7dd4-ac63-df4fbd8b42a3&attributes[referralCampaign]=one-month-reward",
-  },
-  {
-    id: "bulletproof",
-    categories: ["food", "supplements"],
-    live: true,
-    inBanner: false,
-    stripHeadline: "15% off Bulletproof",
-    stripSub: " — coffee and collagen for the ordinary morning",
-    stripCta: "Shop Bulletproof",
-    cardEyebrow: "Coffee for an ordinary morning",
-    cardBody:
-      "Bulletproof sells coffee, collagen, and a few pantry staples. Use this referral link, or code DUSJMZYNL, for 15% off a first qualifying order.",
-    cardCta: "Get 15% off Bulletproof",
-    href: "https://www.bulletproof.com/collections/all?referral_code=DUSJMZYNL",
   },
   {
     id: "lmnt",
