@@ -48,7 +48,7 @@ function LentPage() {
     <main className="mx-auto max-w-2xl px-4 py-10 sm:px-6 sm:py-12">
       <p className="text-sm font-medium text-accent">A Catholic guide · Lent 2027</p>
       <h1 className="mt-2 font-display text-3xl font-semibold leading-tight text-fg sm:text-4xl">
-        Lent 2027 Dates, Catholic Fasting Rules &amp; Household Plan
+        Lent 2027 Dates, Catholic Fasting Rules & Household Plan
       </h1>
       <p className="mt-4 border-l-2 border-gold pl-4 text-sm leading-relaxed text-muted italic">
         Return to me with your whole heart. — Joel 2:12
@@ -154,7 +154,7 @@ function LentPage() {
       </div>
 
       <section className="mt-10 rounded-2xl border border-border bg-surface p-5">
-        <h2 className="font-display text-xl font-semibold text-fg">Household staples &amp; tools</h2>
+        <h2 className="font-display text-xl font-semibold text-fg">Household staples & tools</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted">
           For meatless Fridays and the ordinary mornings of Lent,{" "}
           <Link to="/shop" className={linkClass}>
@@ -167,6 +167,11 @@ function LentPage() {
       <div className="mt-10 border-t border-border pt-8 text-sm leading-relaxed text-muted">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
+          <li>
+            <Link to="/christmas" className={linkClass}>
+              Christmas Season 2026-2027: Dates, Epiphany, and Catholic Rules
+            </Link>
+          </li>
           <li>
             <Link to="/fasting" className={linkClass}>
               The fasting calendar, day by day
