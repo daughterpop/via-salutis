@@ -8,7 +8,7 @@ import { SubscribeForm, type SubscribeCopy } from "@/components/subscribe-form";
  * The other guides offer the Sunday Ember letter and a short note before the
  * Ember weeks and before Lent.
  */
-export type SeasonalGuide = "advent" | "lent" | "ember-days" | "fasting";
+export type SeasonalGuide = "advent" | "lent" | "ember-days" | "fasting" | "christmas";
 
 const SUNDAY = "Ember comes each Sunday: one fast, one food, and one prayer for the week.";
 
@@ -37,6 +37,13 @@ const COPY: Record<SeasonalGuide, SubscribeCopy> = {
     eyebrow: "Ember · Sundays",
     title: "Keep the days as they come",
     blurb: `The calendar shows what today asks; the Sunday letter carries it into the week. ${SUNDAY} Sign up, and it will be there each Sunday in the weeks before the Ember days and before Lent.`,
+    button: "Send me the Sunday letter",
+    successNote: "Confirm your address and the Sunday letter is yours.",
+  },
+  christmas: {
+    eyebrow: "Ember · Sundays",
+    title: "Keep the Christmas season",
+    blurb: `${SUNDAY} Sign up, and it will be there each Sunday through Epiphany and into the weeks before Lent.`,
     button: "Send me the Sunday letter",
     successNote: "Confirm your address and the Sunday letter is yours.",
   },
