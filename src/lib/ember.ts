@@ -16,6 +16,26 @@ export type EmberEdition = {
 
 export const EMBER_EDITIONS: EmberEdition[] = [
   {
+    slug: "return-to-nazareth",
+    issue: 8,
+    title: "Return to Nazareth",
+    lede: "The presentation is finished and the Holy Family turns toward home. This week the household keeps Friday as the calendar gives it, sets the ordinary table again, and lets the peace of Christ hold what the feast has left behind.",
+    dateLabel: "December 27, 2026",
+    sundayLabel: "The Holy Family of Jesus, Mary, and Joseph",
+    lanes: [
+      { lane: "fast", title: "Friday, January 1 is the Solemnity of Mary. Abstinence is lifted; the ordinary Friday waits until the Octave ends." },
+      { lane: "food", title: "Feed the house from what Christmas left. The ordinary table does not need a new menu." },
+      { lane: "prayer", title: "Let the peace of Christ control your hearts, the peace into which you were also called in one body." },
+    ],
+    body: [
+      "When the days of purification were completed, Joseph and Mary took the child up to Jerusalem and presented him to the Lord. They offered the pair of turtledoves the law allowed. Simeon took the child in his arms. Anna spoke of him to those who waited. Then, when they had fulfilled all the prescriptions, they returned to Galilee, to their own town of Nazareth. The child grew and became strong, filled with wisdom, and the favor of God was upon him.",
+      "A household knows that return. Christmas has been kept. The guests have gone or the house is quieter. The nights were longer, the table fuller, sleep thinner than the children needed. Nazareth is not a retreat from the feast; it is where the ordinary obedience continues. Sirach tells the son to honor his father and care for him in age. Colossians asks the house to put on compassion, kindness, humility, gentleness, and patience, and over all these love, the bond of perfection. The body that carried the Octave still needs the ordinary night.",
+      "Friday, January 1, is the Solemnity of Mary, the Mother of God. Because a solemnity falls on Friday, the law of abstinence does not bind. Latin-rite Catholics fourteen and older are free from meatless that day, just as they were on Christmas. The next ordinary Friday will ask the usual small obedience. Those who are ill, pregnant, or nursing were never asked for more. The house does not invent a harder fast to mark the new year.",
+      "Let the peace of Christ control your hearts, the peace into which you were also called in one body. And be thankful. The word of Christ can dwell in the house that is still tired. Whatever is done this week, in the kitchen or the night watch, can be done in the name of the Lord Jesus. The child grew strong in the ordinary town. The house can too.",
+      "From the cellar: Transition gives one month free with the code TRANSITIONVTRTF4 — an adaptive plan for those who train inside a vocation, not a new rule of life.",
+    ],
+  },
+  {
     slug: "oil-already-in-hand",
     issue: 7,
     title: "Oil already in hand",
