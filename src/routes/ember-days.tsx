@@ -57,7 +57,7 @@ export const Route = createFileRoute("/ember-days")({
     guideHead({
       title: "Ember Days 2026–2027: Dates and Rules",
       description:
-        "Every Ember day for 2026 and 2027 (next: Dec 16, 18, 19, 2026), the traditional fast and abstinence, their current status in the U.S., and how a family can keep them.",
+        "Every Ember day for 2026 and 2027 (next: Feb 17, 19, 20, 2027), the traditional fast and abstinence, their current status in the U.S., and how a family can keep them.",
       path: "/ember-days",
       date: GUIDE_UPDATED,
       faqs: FAQS,
@@ -73,7 +73,7 @@ function EmberDaysPage() {
       <p className="mt-6 text-base leading-relaxed text-fg/90">
         Four times a year the Roman Church kept three days of fasting together: a Wednesday, a Friday, and a
         Saturday. These are the Ember days. They are no longer required in the United States, but they are old,
-        simple, and still open to anyone. The next ones fall on <strong>December 16, 18, and 19, 2026</strong>.
+        simple, and still open to anyone. The next ones fall on <strong>February 17, 19, and 20, 2027</strong>, in Lent.
       </p>
 
       <GuideSection title="Ember days 2026–2027">
@@ -90,7 +90,7 @@ function EmberDaysPage() {
           ))}
         </div>
         <p className="text-sm text-muted">
-          Earlier in 2026: February 25, 27, 28 (Lent); May 27, 29, 30 (Pentecost); September 16, 18, 19. The{" "}
+          Earlier in 2026: February 25, 27, 28 (Lent); May 27, 29, 30 (Pentecost); September 16, 18, 19; December 16, 18, 19 (Advent). The{" "}
           <Link to="/fasting" className={linkClass}>
             fasting calendar
           </Link>{" "}
