@@ -5,7 +5,7 @@ import { formatIssue, latestEdition } from "@/lib/ember";
 import { isKitGuardMessage, kitEnabled, LEAD_MAGNET, subscribe } from "@/lib/kit";
 import { cn } from "@/lib/utils";
 
-/** Optional seasonal copy for the signup card. Defaults keep the current Advent-plan offer. */
+/** Optional seasonal copy for the signup card. Defaults offer the current lead magnet, the Lent 2027 plan. */
 export type SubscribeCopy = {
   eyebrow?: string;
   title: string;
@@ -135,9 +135,18 @@ export function SubscribeForm({ copy, compact = false }: { copy?: SubscribeCopy;
           </p>
           {kit && (
             <p className="mb-4 text-center text-sm text-muted">
-              {copy?.successNote ?? "Confirm your address and the Advent plan comes in the next email."}
+              {copy?.successNote ?? "Check your email to confirm your address. Your Lent plan is ready to download below."}
             </p>
           )}
+          <p className="mb-4 text-center">
+            <a
+              href={LEAD_MAGNET.href}
+              download
+              className="font-medium text-accent underline-offset-2 hover:underline"
+            >
+              {LEAD_MAGNET.downloadLabel}
+            </a>
+          </p>
           <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted">
             Welcome gift · {formatIssue(latest)}
           </p>

@@ -149,6 +149,47 @@ function FastingPage() {
       </div>
 
       <section className="mt-8 rounded-2xl border border-border bg-surface p-5">
+        <h2 className="font-semibold text-fg">Common questions about Catholic fasting days</h2>
+        <dl className="mt-3 space-y-4 text-sm leading-relaxed text-muted">
+          <div>
+            <dt className="font-semibold text-fg">What are the Catholic days of fasting and abstinence?</dt>
+            <dd className="mt-1">
+              In the Latin Church in the United States, the required fast days are Ash Wednesday and Good Friday, for
+              Catholics ages 18 to 59. Abstinence from meat binds those 14 and older on those two days and on the Fridays
+              of Lent. Every Friday of the year is a day of penance; outside Lent, the U.S. bishops permit another act of
+              penance in place of abstinence. The calendar above shows what each day asks.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-fg">What is the difference between fasting and abstinence?</dt>
+            <dd className="mt-1">
+              Fasting limits how much is eaten: one full meal and two smaller meals that together do not equal it.
+              Abstinence limits what is eaten: no meat. Ash Wednesday and Good Friday are both; the Fridays of Lent are
+              abstinence only.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-fg">Do Catholics have to abstain from meat on Fridays outside Lent?</dt>
+            <dd className="mt-1">
+              Friday remains a day of penance all year (canon 1250). Outside Lent, the U.S. bishops permit Catholics to
+              substitute another penance for abstinence from meat. Keeping meatless Fridays all year is this
+              house&rsquo;s own practice, not a separate U.S. obligation. A Friday that is a solemnity, such as
+              Christmas or Mary, Mother of God, carries no abstinence.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-fg">Where are the Lent 2027 dates and rules?</dt>
+            <dd className="mt-1">
+              <Link to="/lent" className="font-medium text-accent hover:underline">
+                The Lent 2027 guide
+              </Link>{" "}
+              gives the dates, who fasts, when meat is off, and answers on Sundays, ages, and when Lent ends.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section className="mt-8 rounded-2xl border border-border bg-surface p-5">
         <h2 className="font-semibold text-fg">The seasons</h2>
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
           <li>

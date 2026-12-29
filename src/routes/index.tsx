@@ -4,6 +4,7 @@ import { ArrowRight, Flame } from "lucide-react";
 import { EmberBand } from "@/components/ember-band";
 import { SubscribeForm } from "@/components/subscribe-form";
 import { ESSAYS, ESSAY_SEQUENCE } from "@/lib/essays";
+import { civilNow } from "@/lib/fasting";
 import { SITE, SISTER } from "@/lib/site";
 import { withUtm } from "@/lib/utm";
 
@@ -19,6 +20,8 @@ export const Route = createFileRoute("/")({
 
 function Home() {
   const recent = ESSAYS.slice(0, 3);
+  // Christmas 2026 ends with the Baptism of the Lord, Sunday, January 10, 2027.
+  const beforeLent = civilNow() < new Date(2027, 0, 11, 12);
 
   return (
     <main>
@@ -57,7 +60,7 @@ function Home() {
             </Link>
             <span className="text-border"> · </span>
             <Link to="/lent" className="font-medium text-accent underline-offset-2 hover:underline">
-              Lent 2027
+              Lent 2027 dates and rules
             </Link>
             <span className="text-border"> · </span>
             <Link to="/ember-days" className="font-medium text-accent underline-offset-2 hover:underline">
@@ -78,12 +81,24 @@ function Home() {
       <div className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 sm:py-12">
         <div className="rounded-2xl border border-accent-soft bg-accent-soft/40 p-5 sm:p-6">
           <p className="text-[10px] font-semibold uppercase tracking-[1.5px] text-accent">The season</p>
-          <h2 className="mt-1 text-lg font-semibold text-fg">Christmas season, through Sunday, January 10</h2>
-          <p className="mt-2 text-sm leading-relaxed text-muted">
-            Advent and the December Ember days are behind us. Mary, Mother of God falls on Friday, January 1 — a
-            solemnity, so Friday abstinence lifts — then Epiphany on Sunday, January 3, and the Baptism of the Lord
-            on Sunday, January 10 closes the season.
-          </p>
+          {beforeLent ? (
+            <>
+              <h2 className="mt-1 text-lg font-semibold text-fg">Christmas season, through Sunday, January 10</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Advent and the December Ember days are behind us. Mary, Mother of God falls on Friday, January 1 — a
+                solemnity, so Friday abstinence lifts — then Epiphany on Sunday, January 3, and the Baptism of the Lord
+                on Sunday, January 10 closes the season. Lent begins on Ash Wednesday, February 10.
+              </p>
+            </>
+          ) : (
+            <>
+              <h2 className="mt-1 text-lg font-semibold text-fg">Lent begins on Ash Wednesday, February 10</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                The Christmas season ended with the Baptism of the Lord on Sunday, January 10. Lent 2027 runs from Ash
+                Wednesday, February 10, to the evening of Holy Thursday, March 25. Easter Sunday is March 28.
+              </p>
+            </>
+          )}
           <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link to="/lent" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
               Lent 2027 dates and rules <ArrowRight size={14} />
