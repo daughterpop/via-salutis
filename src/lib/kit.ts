@@ -10,10 +10,18 @@ export const KIT_FORM_ID: string = "10211477";
 
 export const kitEnabled = () => KIT_FORM_ID !== "PENDING" && /^\d+$/.test(KIT_FORM_ID);
 
-/** The current signup incentive. Kit's incentive email delivers the file. */
+/**
+ * The current signup incentive: a printable offered on the site itself, with a
+ * download link shown once the signup is sent. Kit's incentive email is set in
+ * Kit and is not controlled here, so the copy never promises what that email
+ * contains.
+ */
 export const LEAD_MAGNET = {
-  title: "An Advent Plan for the Household (2026)",
-  blurb: "A free two-page printable: a week-by-week plan from November 29 to Christmas Eve, with the Fridays, the Ember days, small sacrifices for adults and children, and the O Antiphons for the table.",
+  title: "A Lent Plan for the Household (2027)",
+  blurb:
+    "A free two-page printable: a week-by-week plan from Ash Wednesday, February 10, to Easter, March 28, with the fast and abstinence days, the optional Ember days, and small sacrifices for adults and children.",
+  href: "/downloads/lent-household-plan-2027.pdf",
+  downloadLabel: "Download the Lent 2027 household plan (PDF)",
 } as const;
 
 export type SubscribeResult = { status: "sent" } | { status: "guard"; url: string };

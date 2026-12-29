@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { GuideFaqList, GuideSection, linkClass } from "@/components/guide";
 import { SeasonalSignup } from "@/components/seasonal-signup";
+import { goPath } from "@/lib/referral-go";
 import { guideHead, type GuideFaq } from "@/lib/seo";
 import { SISTER } from "@/lib/site";
 import { withUtm } from "@/lib/utm";
@@ -22,6 +23,26 @@ const FAQS: GuideFaq[] = [
     q: "Do children have to fast in Lent?",
     a: "No. Children under 14 are not bound to abstinence, and no one under 18 is bound to fast. Parents are still asked to form them in the sense of penance.",
   },
+  {
+    q: "When does Lent end in 2027?",
+    a: "Lent 2027 ends on the evening of Holy Thursday, March 25, when the Mass of the Lord’s Supper begins the Easter Triduum. Lent does not end on Easter Sunday. The Triduum runs from that Mass through Evening Prayer on Easter Sunday, March 28.",
+  },
+  {
+    q: "Do Sundays count in Lent?",
+    a: "The Sundays of Lent are part of the season, but they are not counted in the forty days, and they are not days of fast or abstinence. A penance chosen for the whole of Lent is a personal practice, and whether to keep it on Sundays is left to one’s own conscience.",
+  },
+  {
+    q: "What does one full meal and two smaller meals mean?",
+    a: "On Ash Wednesday and Good Friday, those bound to fast may eat one full meal. Two smaller meals, enough to keep up strength, may be taken as well, but together they should not equal a second full meal. Solid food is not taken between meals. Liquids are allowed.",
+  },
+  {
+    q: "Are fish, eggs, broth, or dairy allowed on abstinence days?",
+    a: "Yes. Abstinence is from meat, meaning the flesh of land animals and birds, including chicken. Fish and other seafood are permitted, and so are eggs, milk, butter, and cheese. Meat broth, gravy, and sauces made with meat are not forbidden by the law of abstinence.",
+  },
+  {
+    q: "What ages are bound to fast and abstain?",
+    a: "In the Latin Church in the United States, fasting binds Catholics from age 18 until the beginning of their 60th year, on Ash Wednesday and Good Friday. Abstinence from meat binds from age 14, on those two days and on the Fridays of Lent. The sick, and those who are pregnant or nursing, are excused from the fast.",
+  },
 ];
 
 export const Route = createFileRoute("/lent")({
@@ -31,7 +52,7 @@ export const Route = createFileRoute("/lent")({
       description:
         "Lent 2027 dates: Ash Wednesday February 10, Good Friday March 26, Easter March 28. Catholic fasting and abstinence rules for the U.S., and a plain household plan.",
       path: "/lent",
-      date: "2026-12-02",
+      date: "2026-12-29",
       faqs: FAQS,
     }),
   component: LentPage,
@@ -55,8 +76,11 @@ function LentPage() {
       </p>
       <p className="mt-6 text-base leading-relaxed text-fg/90">
         Lent 2027 begins on <strong>Ash Wednesday, February 10</strong>, and ends on the evening of{" "}
-        <strong>Holy Thursday, March 25</strong>, with the Mass of the Lord’s Supper. Easter Sunday is{" "}
-        <strong>March 28</strong>. Below is what the Church in the United States asks, what is traditional and optional, and a simple way a household can keep the season.
+        <strong>Holy Thursday, March 25</strong>, when the Mass of the Lord’s Supper begins the Easter Triduum. Easter
+        Sunday is <strong>March 28</strong>. In the United States, Catholics ages 18 to 59 fast on Ash Wednesday and Good
+        Friday (<strong>March 26</strong>), and those 14 and older abstain from meat on those two days and on the Fridays
+        of Lent. Below is what the Church asks, what is traditional and optional, and a simple way a household can keep
+        the season.
       </p>
 
       <GuideSection title="Lent 2027 dates">
@@ -160,7 +184,18 @@ function LentPage() {
           <Link to="/shop" className={linkClass}>
             the cellar
           </Link>{" "}
-          lists what this house actually uses: prayer books and sacramentals from The Catholic Company, pantry staples from Thrive Market, and Bulletproof coffee. Referral terms are written in the open, and nothing there replaces the fast.
+          lists what this house actually uses: pantry staples from{" "}
+          <a href={goPath("thrive-market")} className={linkClass} rel="sponsored nofollow noopener">
+            Thrive Market
+          </a>
+          , prayer books and sacramentals from{" "}
+          <a href={goPath("catholic-company")} className={linkClass} rel="sponsored nofollow noopener">
+            The Catholic Company
+          </a>
+          , and Bulletproof coffee. Nothing there replaces the fast.
+        </p>
+        <p className="mt-3 text-xs leading-relaxed text-muted">
+          Some links are affiliate referrals. If you use them, Via Salutis may earn a commission at no extra cost to you.
         </p>
       </section>
 

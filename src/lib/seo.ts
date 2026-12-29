@@ -165,7 +165,7 @@ export function sitemapEntries(): SitemapEntry[] {
     "/ember": latestEmber,
     "/essays": latestEssay,
     "/advent": GUIDE_UPDATED,
-    "/lent": "2026-12-02",
+    "/lent": "2026-12-29",
     "/ember-days": GUIDE_UPDATED,
   };
 
