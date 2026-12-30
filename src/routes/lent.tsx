@@ -203,6 +203,11 @@ function LentPage() {
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">Further reading</p>
         <ul className="mt-3 space-y-2">
           <li>
+            <Link to="/christmas" className={linkClass}>
+              Christmas season and Epiphany 2027
+            </Link>
+          </li>
+          <li>
             <Link to="/fasting" className={linkClass}>
               The fasting calendar, day by day
             </Link>

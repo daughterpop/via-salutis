@@ -199,6 +199,12 @@ function FastingPage() {
             : Ash Wednesday, Good Friday, and what the Church requires.
           </li>
           <li>
+            <Link to="/christmas" className="font-medium text-accent hover:underline">
+              Christmas season and Epiphany 2027
+            </Link>
+            : dates through the Baptism of the Lord, and what the Church asks.
+          </li>
+          <li>
             <Link to="/advent" className="font-medium text-accent hover:underline">
               How to fast in Advent
             </Link>

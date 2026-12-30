@@ -7,7 +7,7 @@ import { SubscribeForm, type SubscribeCopy } from "@/components/subscribe-form";
  * Since Advent 2026 ended, every guide offers the printable Lent 2027 household
  * plan. The download link is shown on the page once the signup is sent.
  */
-export type SeasonalGuide = "advent" | "lent" | "ember-days" | "fasting";
+export type SeasonalGuide = "advent" | "christmas" | "lent" | "ember-days" | "fasting";
 
 const SUNDAY = "Ember comes each Sunday: one fast, one food, and one prayer for the week.";
 const PLAN = "Sign up, and the download link for the free two-page Lent 2027 household plan appears here.";
@@ -24,6 +24,10 @@ const COPY: Record<SeasonalGuide, SubscribeCopy> = {
   advent: {
     ...lentPlan,
     blurb: `Advent is over. ${PLAN} ${SUNDAY}`,
+  },
+  christmas: {
+    ...lentPlan,
+    blurb: `The Christmas season ends on January 10. ${PLAN} ${SUNDAY}`,
   },
   lent: {
     ...lentPlan,

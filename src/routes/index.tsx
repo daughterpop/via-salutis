@@ -59,6 +59,10 @@ function Home() {
               Fasting in Advent
             </Link>
             <span className="text-border"> · </span>
+            <Link to="/christmas" className="font-medium text-accent underline-offset-2 hover:underline">
+              Christmas season and Epiphany
+            </Link>
+            <span className="text-border"> · </span>
             <Link to="/lent" className="font-medium text-accent underline-offset-2 hover:underline">
               Lent 2027 dates and rules
             </Link>
@@ -100,6 +104,9 @@ function Home() {
             </>
           )}
           <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <Link to="/christmas" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
+              Christmas season and Epiphany <ArrowRight size={14} />
+            </Link>
             <Link to="/lent" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover">
               Lent 2027 dates and rules <ArrowRight size={14} />
             </Link>
